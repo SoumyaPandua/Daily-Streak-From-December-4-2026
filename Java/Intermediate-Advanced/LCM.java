@@ -1,0 +1,13 @@
+public class LCM{
+    public static void main(String[] args){
+        int num1 = 11;
+        int num2 = 18;
+        int lcm = 1;
+        for (int i = 1; i <= num1 * num2; i++){
+            if ( i % num1 == 0 && i % num2 == 0){
+                lcm = i;
+            }
+        }
+        System.out.println(lcm);
+    }
+}
