@@ -1,23 +1,16 @@
-// Check whether a number is a strong number (e.g. 145 = 1! + 4! + 5!).
+// Print all perfect numbers between 1 and 10,000.
 public class Perfect{
     public static void main(String[] args){
-        int num = 145;
-        int temp = num;
-        int digit;
-        int sum = 0;
-        while(temp > 0){
-            digit = temp % 10;
-            int factorial = 1;
-            for (int i = 1; i <= digit; i++){
-                factorial = factorial * i;
+        for (int i = 1; i <= 10000; i++){
+            int sum = 0;
+            for(int j = 1; j <= i/2; j++){
+                if (i % j == 0){
+                    sum += j;
+                }
             }
-            sum += factorial;
-            temp /= 10;
-        }
-        if(num == sum){
-            System.out.println("Perfect");
-        }else{
-            System.out.println("Not Perfect");
+            if(i == sum){
+                System.out.println(i);
+            }
         }
     }
 }
